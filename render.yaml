@@ -2,7 +2,7 @@ services:
   - type: web
     name: her-garden
     runtime: static
-    buildCommand: npm ci && npm run build
+    buildCommand: npm ci --legacy-peer-deps && npm run build
     staticPublishPath: ./dist
     routes:
       - type: rewrite

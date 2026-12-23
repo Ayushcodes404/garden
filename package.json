@@ -2,7 +2,7 @@
   "name": "enchanted-bloom-valley",
   "version": "1.0.0",
   "scripts": {
-    "start": "npm install && vite --open",
+    "start": "node scripts/preview.mjs",
     "dev": "vite",
     "build": "vite build",
     "build:single": "vite build --mode single --outDir dist-single",
